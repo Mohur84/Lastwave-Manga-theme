@@ -1,0 +1,36 @@
+{
+  "id": "manga-ink",
+  "name": "Manga Ink",
+  "type": "theme",
+  "version": "1.5.0",
+  "apiVersion": 1,
+  "minAppVersion": "3.0.0",
+  "author": {
+    "name": "Zero",
+    "github": "Mohur84"
+  },
+  "description": "Warm tankōbon paper panels, halftone screentones, speech-bubble karaoke lyrics, bold ink icons, and an audio-reactive focus-line Manga Panel view.",
+  "tags": ["manga", "comic", "light", "dark", "monochrome", "visualiser", "custom-ui"],
+  "swatch": ["#f7f5ee", "#e8e3d5", "#e63946"],
+  "previews": ["previews/1.png","previews/2.png","previews/3.png","previews/4.png"],
+  "updatedAt": "2026-12-26",
+  "entry": "theme.css",
+  "script": "theme.js",
+  "variants": [
+    {
+      "id": "color-spread",
+      "name": "Color Spread",
+      "swatch": ["#f7f5ee", "#e8e3d5", "#e63946"]
+    },
+    {
+      "id": "tankobon",
+      "name": "Tankōbon",
+      "swatch": ["#f7f5ee", "#e8e3d5", "#111111"]
+    },
+    {
+      "id": "seinen-night",
+      "name": "Seinen Night",
+      "swatch": ["#0e0e0f", "#19191c", "#f7f5ee"]
+    }
+  ]
+}
